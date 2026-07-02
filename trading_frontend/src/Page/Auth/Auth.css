@@ -1,0 +1,14 @@
+.authContainer {
+    /* background-image: url('/Login.jpg'); */
+    background-image: url('/8.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.bgBlur{
+    backdrop-filter: blur(10px);
+
+}
